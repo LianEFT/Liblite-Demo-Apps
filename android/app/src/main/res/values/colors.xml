@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0B63CE</color>
+    <color name="surface_tint">#EAF3FF</color>
+    <color name="log_background">#111827</color>
+    <color name="log_text">#E5F1FF</color>
+</resources>

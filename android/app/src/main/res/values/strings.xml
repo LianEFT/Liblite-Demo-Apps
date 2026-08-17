@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lib Lite Android Demo</string>
+    <string name="screen_title">SDK Diagnostic</string>
+    <string name="screen_intro">Run Lib Lite V1.4.72 directly and capture the Android result code, error location, transaction reference, and trace ID when supplied.</string>
+    <string name="environment_label">Environment</string>
+    <string name="environment_test">Test</string>
+    <string name="environment_live">Live</string>
+    <string name="transaction_code_label">Transaction code</string>
+    <string name="api_token_label">Lib Lite token</string>
+    <string name="suggested_msisdn_label">Pre-filled mobile number</string>
+    <string name="sms_hash_label">SMS Retriever app hash</string>
+    <string name="sms_hash_helper">Optional. Regenerated automatically for the current signing certificate.</string>
+    <string name="status_ready">Ready</string>
+    <string name="start_checkout">Start checkout</string>
+    <string name="reset_registration">Reset SDK registration</string>
+    <string name="diagnostic_log">Diagnostic log</string>
+    <string name="copy_log">Copy log</string>
+    <string name="clear_log">Clear log</string>
+    <string name="live_dialog_title">Run a live checkout?</string>
+    <string name="live_dialog_message">This will submit code %1$s to the live Scan to Pay environment.</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_action">Continue</string>
+    <string name="reset_dialog_title">Reset SDK registration?</string>
+    <string name="reset_dialog_message">This clears Lib Lite registration data on this device. Use it only when testing first-time activation.</string>
+    <string name="reset">Reset</string>
+</resources>

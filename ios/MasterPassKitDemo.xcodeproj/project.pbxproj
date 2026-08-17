@@ -1,0 +1,509 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		537B05460FBF21960253C83B /* DiagnosticViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C39565F38DAEFDA5D9A0F79 /* DiagnosticViewController.swift */; };
+		59AA9D148771E0A843AEB8C8 /* MasterPassKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DE376CBA6DAAE5CF717BDBF /* MasterPassKit.xcframework */; };
+		74BDC1A5B390F49CB79A87A1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF9DDF041D4039A12ECBBD51 /* Foundation.framework */; };
+		76737873965FD38278485B24 /* MasterPassKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5DE376CBA6DAAE5CF717BDBF /* MasterPassKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		917CAA6FE7371E51A9F13D81 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB17C4F9F88D6FBEAECFADC /* SceneDelegate.swift */; };
+		9B9EA16BFDF7B0DD9445D10C /* InputValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A692885B1E883AEA71230D /* InputValidator.swift */; };
+		A88D8BD1EDE88EB3D01CC564 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B732C3D8A6239F225A944CE5 /* AppDelegate.swift */; };
+		B9B91FC5C152EEC0DE8B4F05 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF9DDF041D4039A12ECBBD51 /* Foundation.framework */; };
+		DD2C7200D903EBC86A2C3156 /* DiagnosticLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64018F824062E4C4B07902D5 /* DiagnosticLogger.swift */; };
+		F2681ABE42CD12EE77EF6617 /* InputValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A893BDEFB896D11AD40F513 /* InputValidatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A052CF98F4602FEAA1A6AF1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1C5883432C51D8B7C173BB06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FEBDF00A93510F2779AC2B7B;
+			remoteInfo = MasterPassKitDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9A051AF54786EE7556141793 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				76737873965FD38278485B24 /* MasterPassKit.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		4A893BDEFB896D11AD40F513 /* InputValidatorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InputValidatorTests.swift; sourceTree = "<group>"; };
+		521F845C0889DF90330AC9A9 /* MasterPassKitDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MasterPassKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		54A692885B1E883AEA71230D /* InputValidator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InputValidator.swift; sourceTree = "<group>"; };
+		5DE376CBA6DAAE5CF717BDBF /* MasterPassKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = MasterPassKit.xcframework; sourceTree = "<group>"; };
+		64018F824062E4C4B07902D5 /* DiagnosticLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiagnosticLogger.swift; sourceTree = "<group>"; };
+		7C39565F38DAEFDA5D9A0F79 /* DiagnosticViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiagnosticViewController.swift; sourceTree = "<group>"; };
+		8D54921A750D925EEA3E8E8C /* MasterPassKitDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MasterPassKitDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8EB17C4F9F88D6FBEAECFADC /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		B732C3D8A6239F225A944CE5 /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BF9DDF041D4039A12ECBBD51 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4BA4A9A57F1ADAB88710AE57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74BDC1A5B390F49CB79A87A1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6D0B1B08C32E46E5BEBF3AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9B91FC5C152EEC0DE8B4F05 /* Foundation.framework in Frameworks */,
+				59AA9D148771E0A843AEB8C8 /* MasterPassKit.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		21B7783956DA9C426E71F976 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				521F845C0889DF90330AC9A9 /* MasterPassKitDemo.app */,
+				8D54921A750D925EEA3E8E8C /* MasterPassKitDemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		442478CA734C555B462C75DF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E0244E2879CF243230E30587 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5BC84495D1EE6B6B2230287A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B732C3D8A6239F225A944CE5 /* AppDelegate.swift */,
+				8EB17C4F9F88D6FBEAECFADC /* SceneDelegate.swift */,
+				54A692885B1E883AEA71230D /* InputValidator.swift */,
+				64018F824062E4C4B07902D5 /* DiagnosticLogger.swift */,
+				7C39565F38DAEFDA5D9A0F79 /* DiagnosticViewController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		710391198E1F8E9360A2DE08 = {
+			isa = PBXGroup;
+			children = (
+				21B7783956DA9C426E71F976 /* Products */,
+				442478CA734C555B462C75DF /* Frameworks */,
+				5BC84495D1EE6B6B2230287A /* App */,
+				AFA30E6C43409D5330EC0DAD /* AppTests */,
+				B34FC4E91B912E7FF98344E9 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		AFA30E6C43409D5330EC0DAD /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				4A893BDEFB896D11AD40F513 /* InputValidatorTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		B34FC4E91B912E7FF98344E9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5DE376CBA6DAAE5CF717BDBF /* MasterPassKit.xcframework */,
+			);
+			path = Frameworks;
+			sourceTree = "<group>";
+		};
+		E0244E2879CF243230E30587 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				BF9DDF041D4039A12ECBBD51 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F3E2E4F85B4E10F71A89197B /* MasterPassKitDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54E7488F9CA15A444CB3493F /* Build configuration list for PBXNativeTarget "MasterPassKitDemoTests" */;
+			buildPhases = (
+				69849914EA0CE4DE3D9F8A6F /* Sources */,
+				4BA4A9A57F1ADAB88710AE57 /* Frameworks */,
+				E98DFA864919EB81B4507417 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				940770DF535DA39E2534DC2B /* PBXTargetDependency */,
+			);
+			name = MasterPassKitDemoTests;
+			productName = MasterPassKitDemoTests;
+			productReference = 8D54921A750D925EEA3E8E8C /* MasterPassKitDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FEBDF00A93510F2779AC2B7B /* MasterPassKitDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 56BDC71F9F4C02E18EE7BDD6 /* Build configuration list for PBXNativeTarget "MasterPassKitDemo" */;
+			buildPhases = (
+				83AA4CABB342D36EF5B9E095 /* Sources */,
+				B6D0B1B08C32E46E5BEBF3AA /* Frameworks */,
+				244221C1932DC1389B44887A /* Resources */,
+				9A051AF54786EE7556141793 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MasterPassKitDemo;
+			productName = MasterPassKitDemo;
+			productReference = 521F845C0889DF90330AC9A9 /* MasterPassKitDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1C5883432C51D8B7C173BB06 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = B9089EDEAFC59CEBB878FCA7 /* Build configuration list for PBXProject "MasterPassKitDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 710391198E1F8E9360A2DE08;
+			productRefGroup = 21B7783956DA9C426E71F976 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FEBDF00A93510F2779AC2B7B /* MasterPassKitDemo */,
+				F3E2E4F85B4E10F71A89197B /* MasterPassKitDemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		244221C1932DC1389B44887A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E98DFA864919EB81B4507417 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69849914EA0CE4DE3D9F8A6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2681ABE42CD12EE77EF6617 /* InputValidatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83AA4CABB342D36EF5B9E095 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A88D8BD1EDE88EB3D01CC564 /* AppDelegate.swift in Sources */,
+				917CAA6FE7371E51A9F13D81 /* SceneDelegate.swift in Sources */,
+				9B9EA16BFDF7B0DD9445D10C /* InputValidator.swift in Sources */,
+				DD2C7200D903EBC86A2C3156 /* DiagnosticLogger.swift in Sources */,
+				537B05460FBF21960253C83B /* DiagnosticViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		940770DF535DA39E2534DC2B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MasterPassKitDemo;
+			target = FEBDF00A93510F2779AC2B7B /* MasterPassKitDemo */;
+			targetProxy = A052CF98F4602FEAA1A6AF1B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01E049197B7D65E2E772BA90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ukheshe.liblitedemo.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MasterPassKitDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MasterPassKitDemo";
+			};
+			name = Debug;
+		};
+		136A12FB24339AA742903D69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8B042BFC2BF0F40E99AE665D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ukheshe.liblitedemo.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MasterPassKitDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MasterPassKitDemo";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B8651DEAE50CC73B02BB9773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = V9566B3H9Q;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ukheshe.liblitedemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C740E14F6426365AF326016D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = V9566B3H9Q;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ukheshe.liblitedemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DB7293C9AB6EA47C46483751 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		54E7488F9CA15A444CB3493F /* Build configuration list for PBXNativeTarget "MasterPassKitDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B042BFC2BF0F40E99AE665D /* Release */,
+				01E049197B7D65E2E772BA90 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		56BDC71F9F4C02E18EE7BDD6 /* Build configuration list for PBXNativeTarget "MasterPassKitDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C740E14F6426365AF326016D /* Release */,
+				B8651DEAE50CC73B02BB9773 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9089EDEAFC59CEBB878FCA7 /* Build configuration list for PBXProject "MasterPassKitDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				136A12FB24339AA742903D69 /* Debug */,
+				DB7293C9AB6EA47C46483751 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1C5883432C51D8B7C173BB06 /* Project object */;
+}
